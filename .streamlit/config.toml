@@ -1,0 +1,21 @@
+[theme]
+base = "light"
+primaryColor = "#2B1B11"
+backgroundColor = "#F7F1E6"
+secondaryBackgroundColor = "#FFFDF8"
+textColor = "#22160E"
+borderColor = "#E6DAC6"
+font = "Plus Jakarta Sans:https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+headingFont = "Cormorant Garamond:https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&display=swap"
+baseRadius = "14px"
+showWidgetBorder = true
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[server]
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false

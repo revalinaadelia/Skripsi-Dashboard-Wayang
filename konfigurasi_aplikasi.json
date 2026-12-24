@@ -1,0 +1,32 @@
+{
+  "kelas": [
+    "Arjuna",
+    "Bima",
+    "Gatot Kaca",
+    "Semar",
+    "Suryaputra"
+  ],
+  "imgsz": 640,
+  "store_side": 640,
+  "preprocessing": "raw",
+  "clahe": {
+    "clip": 2.0,
+    "tile": 8
+  },
+  "conf": 0.25,
+  "ambang": 0.65,
+  "cam_layers": [
+    16,
+    19,
+    22
+  ],
+  "cam_tanda": "skor_deteksi",
+  "cam_side": 512,
+  "run": "dengan_c2psa_raw_latar_s0",
+  "ringkasan": {
+    "foto_uji_benar": 225,
+    "foto_uji": 225,
+    "map50": 0.7075,
+    "pointing_game": 0.9333
+  }
+}
