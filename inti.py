@@ -128,12 +128,13 @@ def ke_rgb(bgr):
 
 
 # ---------------------------------------------------------------- kartu hasil yang bisa diunduh
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from io import BytesIO
 from PIL import Image, ImageDraw, ImageFont
 
 ASET = FOLDER / 'aset'
 BULAN = ['Januari', 'Februari', 'Maret', 'April', 'Mei', 'Juni', 'Juli', 'Agustus', 'September', 'Oktober', 'November', 'Desember']
+WIB = timezone(timedelta(hours=7), 'WIB')   # sama dengan Asia/Jakarta; tidak bergantung pada jam server
 
 
 def _huruf(nama, ukuran):
@@ -279,7 +280,7 @@ def kartu_unduhan(foto_bgr, tokoh, julukan, keyakinan, ambang, deskripsi, dialog
     d = ImageDraw.Draw(im)
     d.text((X0 + 76, 64), 'RUPAWARA', font=_huruf('CormorantGaramond_700Bold.ttf', 40), fill=TINTA)
     d.text((X0 + 78, 108), 'PENGENAL WAYANG', font=_huruf('PlusJakartaSans_500Medium.ttf', 15), fill=EMAS_TEKS)
-    sekarang = datetime.now()
+    sekarang = datetime.now(WIB)
     waktu = f'{sekarang.day} {BULAN[sekarang.month - 1]} {sekarang.year} · {sekarang:%H.%M} WIB'
     f_kecil = _huruf('PlusJakartaSans_500Medium.ttf', 21)
     d.text((X1 - d.textlength(waktu, font=f_kecil), 84), waktu, font=f_kecil, fill=REDUP)
